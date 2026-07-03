@@ -7,6 +7,10 @@ sdk: docker
 app_port: 7860
 pinned: false
 ---
+<img width="600" height="338" alt="EgyptIran (1)" src="https://github.com/user-attachments/assets/b5a096dc-6085-4f6a-b586-7bbb5150e11e" />
+<img width="600" height="338" alt="Iran Belg" src="https://github.com/user-attachments/assets/9090e30e-32d7-43cc-b6eb-c0b1a1b8a53a" />
+
+
 
 # VAR-style Offside Visualizer
 
